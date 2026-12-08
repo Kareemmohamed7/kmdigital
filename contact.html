@@ -5,10 +5,14 @@
 <meta property="og:title" content="K&amp;M Digital — تواصل"/><meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="assets/style.css"/><link rel="icon" href="img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="assets/style.css"/>
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png"/>
+<link rel="icon" href="img/favicon-192.png" sizes="192x192" type="image/png"/>
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png"/>
+<meta name="theme-color" content="#0B0E12"/>
 </head><body class="">
 <header class="hdr"><div class="wrap hdr-in">
-  <a class="brand" href="index.html"><span class="mark" aria-hidden="true">&amp;</span><span class="wordmark"><b>K&amp;M Digital</b><span><span data-en="Software &amp;amp; Digital Media">برمجيات ووسائط رقمية</span></span></span></a>
+  <a class="brand" href="index.html"><img src="img/logo-01-ink.png" width="189" height="52" alt="K&amp;M Digital — كيه آند إم ديجيتال"/></a>
   <nav class="nav"><a href="index.html"><span data-en="Home">الرئيسية</span></a><a href="work.html"><span data-en="Work">شغلنا</span></a><a href="index.html#process"><span data-en="Process">إزاي بنشتغل</span></a><a href="contact.html" aria-current="page"><span data-en="Contact">تواصل</span></a></nav>
   <div class="hdr-act">
     <div class="lang" role="group" aria-label="Language">
@@ -40,9 +44,17 @@
       </div>
       <div class="field"><label for="d"><span data-en="What you need">تفاصيل المشكلة</span></label>
         <textarea id="d" name="details" placeholder="اكتب في سطرين: بتعمل إيه دلوقتي، وإيه اللي عايز يتحسن."></textarea></div>
-      <button class="btn btn-ink" type="submit"><span data-en="Send request">ابعت الطلب</span></button>
-      <p class="muted" style="font-size:12.5px"><span data-en="The button opens your email app with the message ready to send to kareemmoohamedd@gmail.com. WhatsApp works too.">الزرار بيفتح برنامج الإيميل عندك والرسالة جاهزة على kareemmoohamedd@gmail.com — أو كلّمنا على واتساب.</span></p>
+      <input class="hp" type="text" name="_honey" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+      <input type="hidden" name="apiKey" id="apiKey" value="sf_2827392a48363e2a7b0c67dc"/>
+      <button class="btn btn-ink" type="submit" id="form-btn"><span data-en="Send request">ابعت الطلب</span></button>
+      <p class="muted form-note" id="form-note"><span data-en="Your request lands straight in my inbox, no email app needed. WhatsApp works too.">الطلب بيوصلني على إيميلي على طول، من غير ما تفتح برنامج إيميل. أو كلّمنا على واتساب.</span></p>
     </form>
+    <div class="form-done" id="form-done" hidden>
+      <div class="done-mark">✓</div>
+      <h3><span data-en="Request received">وصلني طلبك</span></h3>
+      <p class="muted"><span data-en="I will reply on the contact you left, usually the same day. In a hurry, WhatsApp is faster.">هرُد عليك على وسيلة التواصل اللي كتبتها، غالبًا في نفس اليوم. لو مستعجل، واتساب أسرع.</span></p>
+      <a class="btn btn-ink" href="https://wa.me/201068642659" target="_blank" rel="noopener"><span data-en="Message us on WhatsApp">كلّمنا على واتساب</span></a>
+    </div>
     <div class="contact-aside">
       <div class="cbox" style="background:var(--ink);color:var(--paper);border-color:var(--ink)">
         <h4 style="color:var(--paper)"><span data-en="Fastest route: WhatsApp">أسرع طريق: واتساب</span></h4>
@@ -71,7 +83,7 @@
 <footer class="ftr"><div class="wrap">
   <div class="ftr-grid">
     <div>
-      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">&amp;</span><span class="wordmark"><b>K&amp;M Digital</b><span><span data-en="Software &amp;amp; Digital Media">برمجيات ووسائط رقمية</span></span></span></a>
+      <a class="brand ftr-brand" href="index.html"><img src="img/logo-01-light.png" width="204" height="56" alt="K&amp;M Digital — كيه آند إم ديجيتال"/></a>
       <p class="muted" style="margin-top:18px;max-width:34ch;font-size:14px"><span data-en="A small studio building software systems, stores and design work. Based in Cairo, working with clients anywhere.">استوديو صغير بيعمل أنظمة برمجية، متاجر، وتصميم — من القاهرة، وبيشتغل مع عملاء في أي مكان.</span></p>
     </div>
     <div><h5><span data-en="Site">الموقع</span></h5>
